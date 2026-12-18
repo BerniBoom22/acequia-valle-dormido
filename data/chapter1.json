@@ -1,0 +1,49 @@
+{
+  "id": "cap01_compuerta",
+  "title_es": "Capítulo 1 · La compuerta atascada",
+  "title_en": "Chapter 1 · The Jammed Sluice",
+  "objectives_es": [
+    "Examina la compuerta y descubre por qué no pasa el agua.",
+    "Algo atasca la compuerta. Busca una herramienta en la caseta.",
+    "La rueda está oxidada y falta la manivela. Explora la higuera y las piedras.",
+    "Todo listo: coloca la manivela y gira la rueda.",
+    "El agua vuelve a la huerta. Tramo restaurado."
+  ],
+  "objectives_en": [
+    "Examine the sluice and find why no water flows.",
+    "Something jams the sluice. Look for a tool in the shed.",
+    "The wheel is rusty and the crank is missing. Check the fig tree and the stones.",
+    "All set: fit the crank and turn the wheel.",
+    "Water returns to the garden. Stretch restored."
+  ],
+  "hints_es": [
+    "Toca la compuerta para mirarla de cerca.",
+    "En la caseta de la guarda suele haber un gancho de poda.",
+    "La aceitera quedó bajo la higuera. La rama que quitaste puede servir de palanca junto a las piedras.",
+    "Usa la manivela en la rueda y después gira la rueda.",
+    "Ya está. Disfruta del agua."
+  ],
+  "items": {
+    "gancho": {"name_es": "Gancho de poda", "name_en": "Pruning hook", "icon": "🪝"},
+    "rama": {"name_es": "Rama recia", "name_en": "Sturdy branch", "icon": "🌿"},
+    "aceitera": {"name_es": "Aceitera", "name_en": "Oil can", "icon": "🫗"},
+    "manivela": {"name_es": "Manivela", "name_en": "Crank handle", "icon": "⚙️"}
+  },
+  "dialogues_es": {
+    "intro": ["Soy la nueva guarda de la acequia.", "La huerta lleva semanas seca. Si consigo abrir esta compuerta, el valle empezará a despertar."],
+    "compuerta_inicio": ["La compuerta está cerrada… y algo la atasca por dentro.", "Parece una rama enorme encajada entre las tablas."],
+    "compuerta_sin_gancho": ["No llego con la mano. Necesito algo largo con gancho."],
+    "caseta_gancho": ["La caseta de la guarda. Aquí está: el gancho de poda de siempre."],
+    "caseta_vacia": ["Cuerdas, sacos y olor a tierra húmeda. Nada más que necesite ahora."],
+    "rama_retirada": ["¡Ahí va! La rama sale entera.", "Es recia y larga… puede servirme de palanca."],
+    "rueda_oxidada": ["La rueda de la compuerta está oxidada y, encima, falta la manivela.", "Sin aceite y sin manivela, esto no gira ni con dos bueyes."],
+    "higuera_aceitera": ["Bajo la higuera, entre las raíces… una aceitera olvidada. ¡Perfecto!"],
+    "higuera_vacia": ["La higuera da una sombra estupenda. Las hormigas han hecho su autopista aquí."],
+    "piedra_sin_palanca": ["Entre estas piedras brilla algo metálico, pero la piedra grande no se mueve a mano."],
+    "manivela_encontrada": ["¡La manivela! Estaba atrapada bajo la piedra desde vete a saber cuándo."],
+    "rueda_aceitada": ["Un buen chorro de aceite… La rueda ya gira suave, sin quejarse."],
+    "manivela_colocada": ["La manivela encaja como si nunca se hubiera ido."],
+    "falta_algo": ["Todavía no. La rueda necesita estar aceitada y tener su manivela."],
+    "final": ["¡Gira! ¡El agua viene!", "Escucha eso… La acequia vuelve a cantar y la huerta a beber.", "Primer tramo restaurado. El valle dormido empieza a despertar."]
+  }
+}
